@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/24WH1A05C5_SAMEEKSHA_NODEJS/static/css/main.ffae00c3.css",
+    "main.js": "/24WH1A05C5_SAMEEKSHA_NODEJS/static/js/main.9b305eab.js",
+    "static/js/453.307c46cb.chunk.js": "/24WH1A05C5_SAMEEKSHA_NODEJS/static/js/453.307c46cb.chunk.js",
+    "index.html": "/24WH1A05C5_SAMEEKSHA_NODEJS/index.html",
+    "main.ffae00c3.css.map": "/24WH1A05C5_SAMEEKSHA_NODEJS/static/css/main.ffae00c3.css.map",
+    "main.9b305eab.js.map": "/24WH1A05C5_SAMEEKSHA_NODEJS/static/js/main.9b305eab.js.map",
+    "453.307c46cb.chunk.js.map": "/24WH1A05C5_SAMEEKSHA_NODEJS/static/js/453.307c46cb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ffae00c3.css",
+    "static/js/main.9b305eab.js"
+  ]
+}
