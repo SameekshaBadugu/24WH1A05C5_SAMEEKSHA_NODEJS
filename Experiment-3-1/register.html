@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="header">
+  24WH1A05C5_SAMEEKSHA - E-BOOK MANAGEMENT SYSTEM
+</div>
+<div class="container">
+  <div class="form-box">
+    <h3>Create Account</h3>
+    <form onsubmit="return register()">
+      <div class="grid-2">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="text" id="username" placeholder="Username" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="date" id="dob" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+      </div>
+      <div style="margin-top:10px;">
+        Gender:
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+      </div>
+      <button type="submit">Register</button>
+    </form>
+    <p>Already have account? <a href="index.html">Login</a></p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
